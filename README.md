@@ -43,7 +43,7 @@ Architecture of the static binary
 #### Default value
 
 ```YAML
-starship_arch: "{{ 'aarch64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'x86_64' }}"
+starship_arch: "{{ {'x86_64': 'x86_64-unknown-linux-musl', 'i386': 'i686-unknown-linux-musl', 'i686': 'i686-unknown-linux-musl', 'aarch64': 'aarch64-unknown-linux-musl', 'arm64': 'aarch64-unknown-linux-musl', 'armv6l': 'arm-unknown-linux-musleabihf', 'armv7l': 'arm-unknown-linux-musleabihf', 'riscv64': 'riscv64gc-unknown-linux-musl'}.get(ansible_facts['architecture'], 'x86_64-unknown-linux-musl') }}"
 ```
 
 ### starship_download
@@ -53,7 +53,7 @@ URL to the archive of the release to install
 #### Default value
 
 ```YAML
-starship_download: https://github.com/starship/starship/releases/download/v{{ starship_version }}/starship-{{ starship_arch }}-unknown-linux-musl.tar.gz
+starship_download: https://github.com/starship/starship/releases/download/v{{ starship_version }}/starship-{{ starship_arch }}.tar.gz
 ```
 
 ### starship_group
