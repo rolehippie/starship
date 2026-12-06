@@ -1,7 +1,7 @@
 ---
 # @var starship_version:description: Version of the release to install
 # renovate: datasource=github-releases depName=starship/starship
-starship_version: 1.27.0
+starship_version: 1.28.0
 
 # @var starship_arch:description: Architecture of the static binary
 starship_arch: "{{ {'x86_64': 'x86_64-unknown-linux-musl', 'i386': 'i686-unknown-linux-musl', 'i686': 'i686-unknown-linux-musl', 'aarch64': 'aarch64-unknown-linux-musl', 'arm64': 'aarch64-unknown-linux-musl', 'armv6l': 'arm-unknown-linux-musleabihf', 'armv7l': 'arm-unknown-linux-musleabihf', 'riscv64': 'riscv64gc-unknown-linux-musl'}.get(ansible_facts['architecture'], 'x86_64-unknown-linux-musl') }}"
