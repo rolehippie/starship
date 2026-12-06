@@ -93,7 +93,7 @@ Version of the release to install
 #### Default value
 
 ```YAML
-starship_version: 1.27.0
+starship_version: 1.28.0
 ```
 
 ## Discovered Tags
