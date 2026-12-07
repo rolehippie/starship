@@ -1,5 +1,39 @@
 # Changelog
 
+## [2.16.0](https://github.com/rolehippie/starship/compare/v2.15.0...v2.16.0) (2026-12-07)
+
+* automated readme update [skip ci] ([7f6a607](https://github.com/rolehippie/starship/commit/7f6a6077916e3ade8b0a52f69e23e23872db7f23))
+* automated readme update [skip ci] ([829c9b6](https://github.com/rolehippie/starship/commit/829c9b65a547b309cb6989ea23461336cb7ca6b6))
+* automated release update [skip ci] ([1a62e0f](https://github.com/rolehippie/starship/commit/1a62e0ff378bef594a419668dc959fcb1dcb1c1d))
+* automated release update [skip ci] ([240a902](https://github.com/rolehippie/starship/commit/240a902aa0e7c23f766e01087c28eccd9b1b62a4))
+* automated release update [skip ci] ([fa0de7c](https://github.com/rolehippie/starship/commit/fa0de7ce654a9194893afd7aff0c99232e830db3))
+* automated release update [skip ci] ([74b3b75](https://github.com/rolehippie/starship/commit/74b3b752057f9f5c1a0c369d9818f5d277f681ca))
+* automated release update [skip ci] ([a268ad9](https://github.com/rolehippie/starship/commit/a268ad942389e70f0adf79e9c69c3f46055f10d6))
+* automated release update [skip ci] ([f24ab97](https://github.com/rolehippie/starship/commit/f24ab9758faffc15e0204e67d217856ee0bdaba6))
+
+### Features
+
+* extend arch detection list to all available values ([672240f](https://github.com/rolehippie/starship/commit/672240f6e348468c5630852ce5124d36da554369))
+
+### Dependencies
+
+* **minor:** update dependency starship/starship to v1.28.0 ([#115](https://github.com/rolehippie/starship/issues/115)) ([de744de](https://github.com/rolehippie/starship/commit/de744deaa847fd23a5a27a70c951973c3fe67a1e))
+* **mise:** update dependency pipx:ansible-core to v2.22.0 ([#104](https://github.com/rolehippie/starship/issues/104)) ([7e1e26b](https://github.com/rolehippie/starship/commit/7e1e26b402d7d961bad88b1c6bb5544a81550528))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#114](https://github.com/rolehippie/starship/issues/114)) ([43ea25d](https://github.com/rolehippie/starship/commit/43ea25dd205f387cbf643e2a83718ac0626ad68d))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.4 ([#108](https://github.com/rolehippie/starship/issues/108)) ([1a44857](https://github.com/rolehippie/starship/commit/1a44857bb11d5486579b4cc5db7725b62e732e75))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#110](https://github.com/rolehippie/starship/issues/110)) ([9fd8a68](https://github.com/rolehippie/starship/commit/9fd8a6814760ebe8be1045c849f75eb3395c4ccf))
+* **mise:** update dependency pipx:ansible-lint to v26.11.0 ([#106](https://github.com/rolehippie/starship/issues/106)) ([86ecf5f](https://github.com/rolehippie/starship/commit/86ecf5fc74e4d48cf43fbc86790916c32a22c5de))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#111](https://github.com/rolehippie/starship/issues/111)) ([c7445b8](https://github.com/rolehippie/starship/commit/c7445b842c28e68e53fd392416d10e1c7c33a346))
+* **mise:** update dependency pipx:molecule to v26.11.0 ([#107](https://github.com/rolehippie/starship/issues/107)) ([826ce5b](https://github.com/rolehippie/starship/commit/826ce5b19527f32c748fa0fd98d7a8be9ec8cd36))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#112](https://github.com/rolehippie/starship/issues/112)) ([59f7b79](https://github.com/rolehippie/starship/commit/59f7b7932466b6d6ba768ebb5fa70d8d75b832e6))
+* **mise:** update dependency prek to v0.5.10 ([#105](https://github.com/rolehippie/starship/issues/105)) ([7e8dffe](https://github.com/rolehippie/starship/commit/7e8dffe75b0112c818afb665d7e091c3fd45812c))
+* **mise:** update dependency prek to v0.5.11 ([#109](https://github.com/rolehippie/starship/issues/109)) ([4d11d56](https://github.com/rolehippie/starship/commit/4d11d56331716e9e494b2057d255922627c2e3b9))
+* **mise:** update dependency prek to v0.5.12 ([#113](https://github.com/rolehippie/starship/issues/113)) ([52ef5bf](https://github.com/rolehippie/starship/commit/52ef5bf36beebb3402330af3d8875a4ced976145))
+* **mise:** update dependency prek to v0.5.7 ([#101](https://github.com/rolehippie/starship/issues/101)) ([73ee0eb](https://github.com/rolehippie/starship/commit/73ee0ebb3e3a63171ecac2819036db11e7839157))
+* **mise:** update dependency prek to v0.5.9 ([#103](https://github.com/rolehippie/starship/issues/103)) ([e6c1848](https://github.com/rolehippie/starship/commit/e6c1848be52ab3e2f649a1fef50e8b09f23e2304))
+* **mise:** update dependency prek to v0.6.1 ([#116](https://github.com/rolehippie/starship/issues/116)) ([df8f985](https://github.com/rolehippie/starship/commit/df8f9858e11800214357c85ac880d465a0438c31))
+* **mise:** update node.js to v26 ([#102](https://github.com/rolehippie/starship/issues/102)) ([7089f13](https://github.com/rolehippie/starship/commit/7089f134646b9bf034406c9d505671ef26acb9e6))
+
 ## [2.15.0](https://github.com/rolehippie/starship/compare/v2.14.0...v2.15.0) (2026-10-19)
 
 ### Dependencies
