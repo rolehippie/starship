@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.16.1](https://github.com/rolehippie/starship/compare/v2.16.0...v2.16.1) (2026-12-21)
+
+* automated readme update [skip ci] ([c1b1b1e](https://github.com/rolehippie/starship/commit/c1b1b1e835ecee102c1c2df79f3a544da0af9e17))
+* automated release update [skip ci] ([5092143](https://github.com/rolehippie/starship/commit/50921437bcc5f45d9fc317bb9cb8a70a379fda58))
+
+### Dependencies
+
+* **mise:** update dependency prek to v0.6.2 ([#118](https://github.com/rolehippie/starship/issues/118)) ([fe4ac45](https://github.com/rolehippie/starship/commit/fe4ac453d9af161edd385bf6644cc21982dd408e))
+* **patch:** update dependency starship/starship to v1.28.1 ([#117](https://github.com/rolehippie/starship/issues/117)) ([bc6206d](https://github.com/rolehippie/starship/commit/bc6206dbdf980df298f977c4eda5d7c92e3c1732))
+
 ## [2.16.0](https://github.com/rolehippie/starship/compare/v2.15.0...v2.16.0) (2026-12-07)
 
 * automated readme update [skip ci] ([7f6a607](https://github.com/rolehippie/starship/commit/7f6a6077916e3ade8b0a52f69e23e23872db7f23))
